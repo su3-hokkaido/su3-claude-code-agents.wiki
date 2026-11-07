@@ -25,4 +25,4 @@ The plugins may change or be withdrawn at any time. Changes to these terms are m
 
 ## Contact
 
-Open an issue at <https://github.com/su3-hokkaido/su3-claude-code-agents/issues>. See also [Support](support) and [Privacy Policy](privacyPolicy).
+Open an issue at <https://github.com/su3-hokkaido/su3-claude-code-agents/issues>. See also [Support](Support) and [Privacy Policy](Privacy-Policy).

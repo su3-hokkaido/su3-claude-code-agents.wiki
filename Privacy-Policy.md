@@ -30,4 +30,4 @@ Changes to this policy are made in this wiki page. The date above shows the last
 
 ## Contact
 
-Open an issue at <https://github.com/su3-hokkaido/su3-claude-code-agents/issues>. See also [Support](support).
+Open an issue at <https://github.com/su3-hokkaido/su3-claude-code-agents/issues>. See also [Support](Support).
